@@ -1,0 +1,7 @@
+[ 'ADIDAS ORIGINAL', 'ZARA COAT 3', 'iphone 13 pro' ]
+India
+[ '', '|', '6b2c1445e8731b3270f130c0', '|', '' ]
+6b2c1445e8731b3270f130c0
+6b2c1445e8731b3270f130c0
+6b2c1445e8731b3270f130c0ADIDAS ORIGINAL$ 11500Wed Dec 23ViewDelete
+Promise { <pending> }

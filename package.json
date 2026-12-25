@@ -1,0 +1,31 @@
+{
+  "name": "firstprogram",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "Regressiontest": "npx playwright test tests_js",
+    "Webtest": "npx playwright test --grep @Web",
+    "APItest": "npx playwright test --grep @API",
+    "Typecheck": "tsc --noEmit",
+    "RegressiontestTS": "playwright test tests_ts --config=playwright.configts.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@azure/identity": "^4.14.1",
+    "@azure/playwright": "^1.1.6",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11",
+    "allure-commandline": "^2.46.2",
+    "allure-playwright": "^3.16.0",
+    "typescript": "^7.1.2"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "exceljs": "^4.4.0"
+  }
+}
